@@ -348,6 +348,7 @@ function Benefits() {
                 </div>
             </div>
 
+            {/* Signups paused — uncomment to show "Sign up now" again
             <div className="w-full flex items-center justify-center">
                 <button className="flex gap-2 mx-auto lg:mx-0 w-full lg:w-max py-4 px-6 items-center justify-center rounded-lg relative">
                     <p>Sign up now</p>
@@ -365,7 +366,7 @@ function Benefits() {
                         />
                     </svg>
                 </button>
-            </div>
+            </div> */}
         </section>
     );
 }

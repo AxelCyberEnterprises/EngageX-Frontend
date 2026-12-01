@@ -43,7 +43,8 @@ import { useSelector } from "react-redux";
 import { Link, Navigate, Route, BrowserRouter as Router, Routes, useLocation } from "react-router";
 import DashboardLayout from "../components/layouts/DashboardLayout";
 import SessionsLayout from "../components/layouts/SessionsLayout";
-import AuthPage from "../pages/auth";
+// Signups paused — uncomment together with the "signup" route below
+// import AuthPage from "../pages/auth";
 import ForgotPassword from "../pages/auth/forgotPassword";
 import LoginPage from "../pages/auth/login";
 import ResetPassword from "../pages/auth/resetPassword";
@@ -183,7 +184,9 @@ function SessionRoutes() {
 function AuthRoutes() {
     return (
         <Routes>
-            <Route path="signup" element={<AuthPage />} />
+            {/* Signups paused — to reopen, uncomment the line below (and the AuthPage import) and remove the redirect after it */}
+            {/* <Route path="signup" element={<AuthPage />} /> */}
+            <Route path="signup" element={<Navigate replace to="/auth/login" />} />
             <Route path="login" element={<LoginPage />} />
             <Route path="forgot-password" element={<ForgotPassword />} />
             <Route path="reset-password" element={<ResetPassword />} />
@@ -273,8 +276,19 @@ export default function AppRoutes() {
                             </WebsiteLayout>
                         }
                     />
+                    {/* Pricing page now lives at /why-engagex (pricing cards hidden) — to bring /pricing back,
+                        uncomment this route and remove the /pricing redirect below
                     <Route
                         path="pricing"
+                        element={
+                            <WebsiteLayout>
+                                <Pricing />
+                            </WebsiteLayout>
+                        }
+                    /> */}
+                    <Route path="pricing" element={<Navigate replace to="/why-engagex" />} />
+                    <Route
+                        path="why-engagex"
                         element={
                             <WebsiteLayout>
                                 <Pricing />

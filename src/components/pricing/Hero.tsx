@@ -32,6 +32,7 @@ function Hero() {
 
                 <div className="absolute w-full gap-y-20 flex flex-col items-center mt-[10rem]">
                     <div>
+                        {/* Original pricing copy — restore when pricing is shown again
                         <p className="big mx-auto text-center text-[#64BA9F]">Tailored price for our users</p>
 
                         <div className="lg:w-[50%] text-center mx-auto space-y-4 flex flex-col items-center">
@@ -41,6 +42,19 @@ function Hero() {
                             <p className="big">
                                 Our plans ensure flexibility and affordability, making sure you get the best value for
                                 your specific speech improvement needs
+                            </p>
+                        </div> */}
+                        <p className="big mx-auto text-center text-[#64BA9F]">
+                            Why EngageX<sup>®</sup>
+                        </p>
+
+                        <div className="lg:w-[50%] text-center mx-auto space-y-4 flex flex-col items-center">
+                            <h1 className="h-max font-montreal leading-snug">
+                                Everything you need <br /> to speak with confidence
+                            </h1>
+                            <p className="big">
+                                Practice in front of avatar audiences that react in real time, rehearse with your own
+                                slides, and get live coach and AI feedback, all in one private, secure platform
                             </p>
                         </div>
                     </div>

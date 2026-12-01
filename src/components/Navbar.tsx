@@ -38,7 +38,9 @@ function Navbar() {
             {[
               { path: "/", label: "Home" },
               { path: "/features", label: "Features" },
-              { path: "/pricing", label: "Pricing" },
+              // Pricing hidden for now (page still reachable at /pricing) — uncomment to show again
+              // { path: "/pricing", label: "Pricing" },
+              { path: "/why-engagex", label: "Why EngageX" },
               { path: "/contact", label: "Contact" },
               { path: "/press", label: "Press" },
               // { path: "/press", label: "Contact" },
@@ -69,11 +71,12 @@ function Navbar() {
                     <p>Login</p>
                   </button>
                 </Link>
+                {/* Signups paused — uncomment to show "Get started" again
                 <Link to="/auth/signup">
                   <button className="h-[3rem] w-[10rem] text-center lg:hidden space-x-4 rounded-lg border bg-green-sheen">
                     <p>Get started</p>
                   </button>
-                </Link>
+                </Link> */}
               </>
             )}
           </div>
@@ -92,11 +95,12 @@ function Navbar() {
                   <p>Login</p>
                 </button>
               </Link>
+              {/* Signups paused — uncomment to show "Get started" again
               <Link to="/auth/signup">
                 <button className="h-[3rem] px-6 space-x-4 hidden lg:flex rounded-lg text-black bg-white">
                   <p>Get started</p>
                 </button>
-              </Link>
+              </Link> */}
             </>
           )}
         </div>

@@ -158,6 +158,7 @@ const EmailAndPasswordForm: React.FC = () => {
                 <p>Login with your organization</p>
             </button> */}
 
+            {/* Signups paused — uncomment to show the "Sign up" prompt again
             <div className="w-full mt-4">
                 <p className="flex items-center text-sm text-muted-foreground gap-1 justify-center">
                     Don't have an account?{" "}
@@ -168,7 +169,7 @@ const EmailAndPasswordForm: React.FC = () => {
                         Sign up
                     </Link>
                 </p>
-            </div>
+            </div> */}
         </div>
     );
 };

@@ -1,12 +1,15 @@
 import { Link } from "react-router-dom";
 
 function FAQs() {
+  // Billing FAQs hidden while pricing is hidden — uncomment them to show again.
+  // Note: the cancellation-policy FAQ is special-cased below by index (idx 4),
+  // which only lines up again once all four billing FAQs are uncommented.
   let faqs = [
-    {
-      question: "Is there a free trial?",
-      answer:
-        "Yes, for leaders seeking an enterprise solution, we provide up to three decision-makers with user access for two sessions",
-    },
+    // {
+    //   question: "Is there a free trial?",
+    //   answer:
+    //     "Yes, for leaders seeking an enterprise solution, we provide up to three decision-makers with user access for two sessions",
+    // },
     {
       question: "How does the virtual audience work?",
       answer:
@@ -17,21 +20,21 @@ function FAQs() {
       answer:
         "Yes! You can upload and practice with your own presentation slides. Your slide content is protected by auto-deletion from the platform upon finishing a session.",
     },
-    {
-      question: "Can I change my plan later?",
-      answer:
-        "Yes, your plan is eligible to be upgraded or downgraded to any plan you choose once your sessions have been utilized or have expired",
-    },
-    {
-      question: "What is your cancellation policy?",
-      answer:
-        "Please note that our cancellation policy does not include refunds",
-    },
-    {
-      question: "How does billing work?",
-      answer:
-        "Session plans are paid upfront before session engagement using any major credit card and must be used within 12 months from the date of purchase",
-    },
+    // {
+    //   question: "Can I change my plan later?",
+    //   answer:
+    //     "Yes, your plan is eligible to be upgraded or downgraded to any plan you choose once your sessions have been utilized or have expired",
+    // },
+    // {
+    //   question: "What is your cancellation policy?",
+    //   answer:
+    //     "Please note that our cancellation policy does not include refunds",
+    // },
+    // {
+    //   question: "How does billing work?",
+    //   answer:
+    //     "Session plans are paid upfront before session engagement using any major credit card and must be used within 12 months from the date of purchase",
+    // },
     {
       question: "Is the platform available as an app?",
       answer:

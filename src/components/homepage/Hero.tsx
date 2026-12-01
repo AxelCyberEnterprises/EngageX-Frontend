@@ -21,12 +21,13 @@ function Hero() {
                 </p>
 
                 <div className="flex items-center gap-4 flex-wrap ">
-                    <Link to="/auth/signup">
+                    {/* Signups paused — was: <Link to="/auth/signup"> ... <p>Sign Up</p> */}
+                    <Link to="/auth/login">
                         <button
                             className="flex gap-4 mt-6 w-full lg:w-max py-3 px-8 items-center justify-center rounded-lg bg-[#64BA9F] text-white font-semibold"
                             onClick={() => localStorage.setItem("clicked", "1")}
                         >
-                            <p>Sign Up</p>
+                            <p>Log In</p>
                             <svg
                                 width="15"
                                 height="18"

@@ -155,10 +155,11 @@ const faqs: FaqItem[] = [
         question: "What is highlighted as a key benefit of the EngageX<sup>®</sup> pricing page?",
         answer: "The page highlights the popular growth plan and provides a comparison against competitors to showcase EngageX<sup>®</sup>'s advantages.",
     },
-    {
-        question: "How do I sign up for EngageX<sup>®</sup>?",
-        answer: "Click sign up, then enter your name, email, and a strong password with at least one unique character.",
-    },
+    // Signups paused — uncomment to show this question again
+    // {
+    //     question: "How do I sign up for EngageX<sup>®</sup>?",
+    //     answer: "Click sign up, then enter your name, email, and a strong password with at least one unique character.",
+    // },
     {
         question: "What should I do after entering my sign-up details?",
         answer: "Hit get started, and you will receive a one-time verification code sent to your email.",

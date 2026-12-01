@@ -1,4 +1,4 @@
-import { Link } from "react-router-dom";
+// import { Link } from "react-router-dom"; // used by the hidden "View full pricing details" button below
 import PricingCard from "./PricingCard";
 
 const plans = [
@@ -59,7 +59,10 @@ const plans = [
     },
 ];
 
-function PricingPlansSection({ showButton = true }: { showButton?: boolean }) {
+// Pricing page hidden — restore this signature when uncommenting the "View full pricing details" button below
+// function PricingPlansSection({ showButton = true }: { showButton?: boolean }) {
+// eslint-disable-next-line @typescript-eslint/no-unused-vars
+function PricingPlansSection(_props: { showButton?: boolean }) {
     return (
         <section className="bg-white px-10 lg:px-20 py-28 font-montserrat">
             {/* Header */}
@@ -93,7 +96,9 @@ function PricingPlansSection({ showButton = true }: { showButton?: boolean }) {
                 ))}
             </div>
 
-            {/* CTA link to full pricing page */}
+            {/* CTA link to full pricing page
+                Pricing page hidden for now (still reachable at /pricing) — uncomment this block
+                and the Link import at the top to show the button again
             {showButton && (
                 <div className="mt-14 text-center">
                     <Link to="/pricing">
@@ -114,7 +119,7 @@ function PricingPlansSection({ showButton = true }: { showButton?: boolean }) {
                         </button>
                     </Link>
                 </div>
-            )}
+            )} */}
         </section>
     );
 }

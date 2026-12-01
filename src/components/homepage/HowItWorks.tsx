@@ -88,7 +88,8 @@ function HowItWorks() {
 
                 {/* CTA */}
                 <div className="flex justify-center mt-14 gap-4 flex-wrap">
-                    <Link to="/auth/signup">
+                    {/* Signups paused — was: <Link to="/auth/signup"> */}
+                    <Link to="/auth/login">
                         <button className="flex gap-2 py-4 px-8 items-center justify-center rounded-lg bg-[#64BA9F] text-white font-semibold">
                             <p>Start Practicing</p>
                             <svg

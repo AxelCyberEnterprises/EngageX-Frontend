@@ -135,9 +135,15 @@ function Footer() {
                                     Features
                                 </Link>
                             </li>
+                            {/* Pricing hidden for now (page still reachable at /pricing) — uncomment to show again
                             <li>
                                 <Link to="/pricing" className={getActiveClass("/pricing")}>
                                     Pricing
+                                </Link>
+                            </li> */}
+                            <li>
+                                <Link to="/why-engagex" className={getActiveClass("/why-engagex")}>
+                                    Why EngageX
                                 </Link>
                             </li>
                             <li>
