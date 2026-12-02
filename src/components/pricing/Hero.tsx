@@ -1,11 +1,13 @@
 function Hero() {
     return (
-        <section className="h-max lg:min-h-[100vh] relative">
-            <div className="space-y-10 flex h-full lg:min-h-[calc(100vh-5rem)] flex-col font-montserrat">
+        <section className="relative overflow-hidden">
+            <div className="relative flex flex-col font-montserrat">
+                {/* Blurred glow behind the hero text — sized to the section instead of a full screen */}
                 <svg
                     width="1439"
                     height="581"
-                    className="h-full min-h-[calc(100vh-5rem)] w-full"
+                    className="absolute inset-0 h-full w-full pointer-events-none"
+                    aria-hidden="true"
                     viewBox="0 0 1439 581"
                     fill="none"
                     xmlns="http://www.w3.org/2000/svg"
@@ -30,7 +32,7 @@ function Hero() {
                     </defs>
                 </svg>
 
-                <div className="absolute w-full gap-y-20 flex flex-col items-center mt-[10rem]">
+                <div className="relative w-full gap-y-12 flex flex-col items-center px-6 pt-20 pb-12 lg:pt-28 lg:pb-16">
                     <div>
                         {/* Original pricing copy — restore when pricing is shown again
                         <p className="big mx-auto text-center text-[#64BA9F]">Tailored price for our users</p>

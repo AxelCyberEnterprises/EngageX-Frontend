@@ -53,7 +53,8 @@ function Hero() {
                     </Link> */}
                 </div>
 
-                <p className="text-sm text-dark-electric-blue/60 mt-2">Free to start. No credit card required.</p>
+                {/* Hidden while signups are paused — uncomment to show again
+                <p className="text-sm text-dark-electric-blue/60 mt-2">Free to start. No credit card required.</p> */}
             </div>
 
             {/* Right — Video */}

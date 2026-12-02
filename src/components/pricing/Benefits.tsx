@@ -3,8 +3,8 @@ import BenefitCheckedSVG from "../features/svgs/BenefitCheckedSVG";
 
 function Benefits() {
     return (
-        <section className="px-10 lg:px-20 space-y-20 py-32">
-            <div className="space-y-10 flex flex-col items-center font-montserrat">
+        <section className="px-10 lg:px-20 space-y-12 lg:space-y-14 py-14 lg:py-20">
+            <div className="space-y-6 flex flex-col items-center font-montserrat">
                 <div className="px-3 py-3 flex gap-2 items-center w-max border rounded-[6px] bg-white border-[#E1E5E7] mx-auto">
                     <svg
                         width="16"
@@ -192,157 +192,157 @@ function Benefits() {
                 </div>
 
                 <div className="flex justify-between items-center">
-                    <p className="border-r w-[35%] pr-2 flex items-center h-[10rem] text-[#262B3A]">
+                    <p className="border-r w-[35%] pr-2 flex items-center self-stretch py-4 text-[#262B3A]">
                         Built for athletes, executives, entrepreneurs, sellers and professional organizations.
                     </p>
-                    <div className="pl-2 h-[10rem] border-r flex w-[40%] justify-center items-center">
+                    <div className="pl-2 self-stretch py-4 border-r flex w-[40%] justify-center items-center">
                         <BenefitCancelSVG />
                     </div>
-                    <div className="pl-2 h-[10rem] flex flex-1 justify-center items-center">
+                    <div className="pl-2 self-stretch py-4 flex flex-1 justify-center items-center">
                         <BenefitCheckedSVG />
                     </div>
                 </div>
 
                 <div className="flex justify-between items-center">
-                    <p className="border-r w-[35%] pr-2 flex items-center h-[10rem] text-[#262B3A]">
+                    <p className="border-r w-[35%] pr-2 flex items-center self-stretch py-4 text-[#262B3A]">
                         Specialist solution for high‑stakes communication performance.
                     </p>
-                    <div className="pl-2 h-[10rem] border-r flex w-[40%] justify-center items-center">
+                    <div className="pl-2 self-stretch py-4 border-r flex w-[40%] justify-center items-center">
                         <BenefitCancelSVG />
                     </div>
-                    <div className="pl-2 h-[10rem] flex flex-1 justify-center items-center">
+                    <div className="pl-2 self-stretch py-4 flex flex-1 justify-center items-center">
                         <BenefitCheckedSVG />
                     </div>
                 </div>
 
                 <div className="flex justify-between items-center">
-                    <p className="border-r w-[35%] pr-2 flex items-center h-[10rem] text-[#262B3A]">
+                    <p className="border-r w-[35%] pr-2 flex items-center self-stretch py-4 text-[#262B3A]">
                         Sessions are tailored to goals, audience, and context.
                     </p>
-                    <div className="pl-2 h-[10rem] border-r flex w-[40%] justify-center items-center">
+                    <div className="pl-2 self-stretch py-4 border-r flex w-[40%] justify-center items-center">
                         <BenefitCancelSVG />
                     </div>
-                    <div className="pl-2 h-[10rem] flex flex-1 justify-center items-center">
+                    <div className="pl-2 self-stretch py-4 flex flex-1 justify-center items-center">
                         <BenefitCheckedSVG />
                     </div>
                 </div>
 
                 <div className="flex justify-between items-center">
-                    <p className="border-r w-[35%] pr-2 flex items-center h-[10rem] text-[#262B3A]">
+                    <p className="border-r w-[35%] pr-2 flex items-center self-stretch py-4 text-[#262B3A]">
                         The platform offers a hybrid approach to data analysis combining certified human coach feedback.
                     </p>
-                    <div className="pl-2 h-[10rem] border-r flex w-[40%] justify-center items-center">
+                    <div className="pl-2 self-stretch py-4 border-r flex w-[40%] justify-center items-center">
                         <BenefitCancelSVG />
                     </div>
-                    <div className="pl-2 h-[10rem] flex flex-1 justify-center items-center">
+                    <div className="pl-2 self-stretch py-4 flex flex-1 justify-center items-center">
                         <BenefitCheckedSVG />
                     </div>
                 </div>
 
                 <div className="flex justify-between items-center">
-                    <p className="border-r w-[35%] pr-2 flex items-center h-[10rem] text-[#262B3A]">
+                    <p className="border-r w-[35%] pr-2 flex items-center self-stretch py-4 text-[#262B3A]">
                         Responds to high impact moments and emotional audience connection.
                     </p>
-                    <div className="pl-2 h-[10rem] border-r flex w-[40%] justify-center items-center">
+                    <div className="pl-2 self-stretch py-4 border-r flex w-[40%] justify-center items-center">
                         <BenefitCancelSVG />
                     </div>
-                    <div className="pl-2 h-[10rem] flex flex-1 justify-center items-center">
+                    <div className="pl-2 self-stretch py-4 flex flex-1 justify-center items-center">
                         <BenefitCheckedSVG />
                     </div>
                 </div>
 
                 <div className="flex justify-between items-center">
-                    <p className="border-r w-[35%] pr-2 flex items-center h-[10rem] text-[#262B3A]">
+                    <p className="border-r w-[35%] pr-2 flex items-center self-stretch py-4 text-[#262B3A]">
                         Track sessions over time to benchmark progress.
                     </p>
-                    <div className="pl-2 h-[10rem] border-r flex w-[40%] justify-center items-center">
+                    <div className="pl-2 self-stretch py-4 border-r flex w-[40%] justify-center items-center">
                         <BenefitCancelSVG />
                     </div>
-                    <div className="pl-2 h-[10rem] flex flex-1 justify-center items-center">
+                    <div className="pl-2 self-stretch py-4 flex flex-1 justify-center items-center">
                         <BenefitCheckedSVG />
                     </div>
                 </div>
 
                 <div className="flex justify-between items-center">
-                    <p className="border-r w-[35%] pr-2 flex items-center h-[10rem] text-[#262B3A]">
+                    <p className="border-r w-[35%] pr-2 flex items-center self-stretch py-4 text-[#262B3A]">
                         Virtual environments with reactionary audience avatars.
                     </p>
-                    <div className="pl-2 h-[10rem] border-r flex w-[40%] justify-center items-center">
+                    <div className="pl-2 self-stretch py-4 border-r flex w-[40%] justify-center items-center">
                         <BenefitCancelSVG />
                     </div>
-                    <div className="pl-2 h-[10rem] flex flex-1 justify-center items-center">
+                    <div className="pl-2 self-stretch py-4 flex flex-1 justify-center items-center">
                         <BenefitCheckedSVG />
                     </div>
                 </div>
 
                 <div className="flex justify-between items-center">
-                    <p className="border-r w-[35%] pr-2 flex items-center h-[10rem] text-[#262B3A]">
+                    <p className="border-r w-[35%] pr-2 flex items-center self-stretch py-4 text-[#262B3A]">
                         Conducts Slide analysis feedback to improve clarity, flow, impact.
                     </p>
-                    <div className="pl-2 h-[10rem] border-r flex w-[40%] justify-center items-center">
+                    <div className="pl-2 self-stretch py-4 border-r flex w-[40%] justify-center items-center">
                         <BenefitCancelSVG />
                     </div>
-                    <div className="pl-2 h-[10rem] flex flex-1 justify-center items-center">
+                    <div className="pl-2 self-stretch py-4 flex flex-1 justify-center items-center">
                         <BenefitCheckedSVG />
                     </div>
                 </div>
 
                 <div className="flex justify-between items-center">
-                    <p className="border-r w-[35%] pr-2 flex items-center h-[10rem] text-[#262B3A]">
+                    <p className="border-r w-[35%] pr-2 flex items-center self-stretch py-4 text-[#262B3A]">
                         Offers custom questions and virtual enviroments that support feedback.
                     </p>
-                    <div className="pl-2 h-[10rem] border-r flex w-[40%] justify-center items-center">
+                    <div className="pl-2 self-stretch py-4 border-r flex w-[40%] justify-center items-center">
                         <BenefitCancelSVG />
                     </div>
-                    <div className="pl-2 h-[10rem] flex flex-1 justify-center items-center">
+                    <div className="pl-2 self-stretch py-4 flex flex-1 justify-center items-center">
                         <BenefitCheckedSVG />
                     </div>
                 </div>
 
                 <div className="flex justify-between items-center">
-                    <p className="border-r w-[35%] pr-2 flex items-center h-[10rem] text-[#262B3A]">
+                    <p className="border-r w-[35%] pr-2 flex items-center self-stretch py-4 text-[#262B3A]">
                         Enterprise offers feedback and reports in English.
                     </p>
-                    <div className="pl-2 h-[10rem] border-r flex w-[40%] justify-center items-center">
+                    <div className="pl-2 self-stretch py-4 border-r flex w-[40%] justify-center items-center">
                         <BenefitCancelSVG />
                     </div>
-                    <div className="pl-2 h-[10rem] flex flex-1 justify-center items-center">
+                    <div className="pl-2 self-stretch py-4 flex flex-1 justify-center items-center">
                         <BenefitCheckedSVG />
                     </div>
                 </div>
 
                 <div className="flex justify-between items-center">
-                    <p className="border-r w-[35%] pr-2 flex items-center h-[10rem] text-[#262B3A]">
+                    <p className="border-r w-[35%] pr-2 flex items-center self-stretch py-4 text-[#262B3A]">
                         Strict privacy; models never train on your data.
                     </p>
-                    <div className="pl-2 h-[10rem] border-r flex w-[40%] justify-center items-center">
+                    <div className="pl-2 self-stretch py-4 border-r flex w-[40%] justify-center items-center">
                         <BenefitCancelSVG />
                     </div>
-                    <div className="pl-2 h-[10rem] flex flex-1 justify-center items-center">
+                    <div className="pl-2 self-stretch py-4 flex flex-1 justify-center items-center">
                         <BenefitCheckedSVG />
                     </div>
                 </div>
 
                 <div className="flex justify-between items-center">
-                    <p className="border-r w-[35%] pr-2 flex items-center h-[10rem] text-[#262B3A]">
+                    <p className="border-r w-[35%] pr-2 flex items-center self-stretch py-4 text-[#262B3A]">
                         Fully mobile-optimized for practice on the go.
                     </p>
-                    <div className="pl-2 h-[10rem] border-r flex w-[40%] justify-center items-center">
+                    <div className="pl-2 self-stretch py-4 border-r flex w-[40%] justify-center items-center">
                         <BenefitCheckedSVG />
                     </div>
-                    <div className="pl-2 h-[10rem] flex flex-1 justify-center items-center">
+                    <div className="pl-2 self-stretch py-4 flex flex-1 justify-center items-center">
                         <BenefitCheckedSVG />
                     </div>
                 </div>
 
                 <div className="flex justify-between items-center">
-                    <p className="border-r w-[35%] pr-2 flex items-center h-[10rem] text-[#262B3A]">
+                    <p className="border-r w-[35%] pr-2 flex items-center self-stretch py-4 text-[#262B3A]">
                         Targeted, actionable reports for your exact goals.
                     </p>
-                    <div className="pl-2 h-[10rem] border-r flex w-[40%] justify-center items-center">
+                    <div className="pl-2 self-stretch py-4 border-r flex w-[40%] justify-center items-center">
                         <BenefitCheckedSVG />
                     </div>
-                    <div className="pl-2 h-[10rem] flex flex-1 justify-center items-center">
+                    <div className="pl-2 self-stretch py-4 flex flex-1 justify-center items-center">
                         <BenefitCheckedSVG />
                     </div>
                 </div>
