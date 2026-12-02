@@ -20,7 +20,7 @@ const StartPublicSpeakingSession = ({ initiationType, setValue, handleSubmit }: 
     const dispatch = useAppDispatch();
 
     const videoSrc =
-        "https://engagex-user-content-1234.s3.us-west-1.amazonaws.com/static-videos/intro-videos/Mike+Public+Speaking+and+Stortellying+INtro.MP4";
+        "https://engagex-user-content-1234.s3.us-west-1.amazonaws.com/static-videos/intro-videos/Mike+public_speaking.mp4";
 
     const handleSessionSetupSubmit = useCallback(
         (values: FormType) => {

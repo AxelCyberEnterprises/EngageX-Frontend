@@ -43,6 +43,8 @@ const VideoPopup = () => {
             className="absolute top-0 left-0 w-full h-full rounded-lg"
             autoPlay
             controls
+            controlsList="nodownload"
+            onContextMenu={(e) => e.preventDefault()}
             src="https://engagex-user-content-1234.s3.us-west-1.amazonaws.com/static-videos/EngageX+advert.mp4"
           >
             Your browser does not support the video tag.

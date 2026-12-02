@@ -133,7 +133,7 @@ const RookieRoomForm = () => {
         if (rookieType === "coach") {
             const coachVideos: Record<string, string> = {
                 nba: `${baseUrl}/Rookie+Room/NBA/NBA+Intro.mp4`,
-                wnba: `${baseUrl}/Rookie+Room/WNBA/WNBA+Intro+Video+.mp4`,
+                wnba: `${baseUrl}/Rookie+Room/All_Sports/All_Sports.mp4`,
                 nfl: `${baseUrl}/Rookie+Room/NFL/NFL+Football+Intro+.mp4`,
                 mlb: `${baseUrl}/Rookie+Room/MLB/MLB+Intro+video.mp4`,
             };
@@ -143,7 +143,7 @@ const RookieRoomForm = () => {
         if (rookieType === "gm") {
             const gmVideos: Record<string, string> = {
                 nba: `${baseUrl}/Rookie+Room/NBA/NBA+GM+Intro+.MP4`,
-                wnba: `${baseUrl}/Rookie+Room/WNBA/WNBA+GM+Intro+.MP4`,
+                wnba: `${baseUrl}/Rookie+Room/All_Sports/All_Sports.mp4`,
                 nfl: `${baseUrl}/Rookie+Room/NFL/NFL+GM+intro.MP4`,
                 // Fixed: MLB should use MLB GM intro, not NFL
                 mlb: `${baseUrl}/Rookie+Room/MLB/MLB+GM+intro.mp4`,
@@ -152,7 +152,7 @@ const RookieRoomForm = () => {
         }
 
         if (rookieType === "media_training") {
-            return `${baseUrl}/intro-videos/Media+Intro.MP4`;
+            return `${baseUrl}/Rookie+Room/All_Sports/All_Sports.mp4`;
         }
 
         return undefined;
@@ -172,7 +172,9 @@ const RookieRoomForm = () => {
                             <Select onValueChange={field.onChange} disabled defaultValue={field.value}>
                                 <SelectTrigger className="h-11 md:w-1/2 rounded-lg focus-visible:ring-0 shadow-none text-foreground data-[placeholder]:text-auro-metal-saurus [&_svg:not([class*='text-'])]:text-[#667085]">
                                     {/* <SelectValue placeholder={companyName} /> */}
-                                    <SelectValue placeholder="All Sports" />
+                                    {/* Always show "All Sports". The field still holds the org's sport (e.g. "wnba"),
+                                        which picks the right coach/GM room — only the displayed text is fixed. */}
+                                    <SelectValue placeholder="All Sports">All Sports</SelectValue>
                                 </SelectTrigger>
                                 <SelectContent className="border-none z-[9999]" position="popper" sideOffset={4}>
                                     {sportsOptions.map(({ value }, index) => (

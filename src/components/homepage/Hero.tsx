@@ -59,7 +59,12 @@ function Hero() {
 
             {/* Right — Video */}
             <div className="flex-1 mt-12 lg:mt-0 flex justify-center lg:justify-end">
-                <video className="w-full max-w-2xl rounded-xl shadow-lg" controls>
+                <video
+                    className="w-full max-w-2xl rounded-xl shadow-lg"
+                    controls
+                    controlsList="nodownload"
+                    onContextMenu={(e) => e.preventDefault()}
+                >
                     <source
                         src="https://engagex-user-content-1234.s3.us-west-1.amazonaws.com/static-videos/new_homepage_hero_engageX.mp4"
                         type="video/mp4"

@@ -19,7 +19,12 @@ function PressCard({ post }: Params) {
         <div className="w-full lg:w-[25rem] space-y-6">
             <div className="h-[25rem] w-full lg:w-[25rem] relative overflow-clip object-cover">
                 {post.video ? (
-                    <video className="absolute h-full w-full object-cover" controls>
+                    <video
+                        className="absolute h-full w-full object-cover"
+                        controls
+                        controlsList="nodownload"
+                        onContextMenu={(e) => e.preventDefault()}
+                    >
                         <source src={post.img} type="video/mp4" />
                     </video>
                 ) : post.link ? (

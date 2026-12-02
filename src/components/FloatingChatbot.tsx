@@ -231,7 +231,12 @@ function FloatingChatbot() {
 
                         <div className=" md:max-h-80 h-full flex flex-col md:flex-row md:gap-6 gap-4 overflow-hidden">
                             <div className="w-full md:w-1/2">
-                                <video className="size-full md:min-h-80 object-cover rounded-xl" controls>
+                                <video
+                                    className="size-full md:min-h-80 object-cover rounded-xl"
+                                    controls
+                                    controlsList="nodownload"
+                                    onContextMenu={(e) => e.preventDefault()}
+                                >
                                     <source
                                         src="https://EngageX-user-content-1234.s3.us-west-1.amazonaws.com/static-videos/Chatbot+greeting2.mp4"
                                         type="video/mp4"

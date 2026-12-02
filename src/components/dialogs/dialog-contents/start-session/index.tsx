@@ -15,7 +15,14 @@ const StartSession = ({ children, videoSrc }: IStartSessionProps) => {
             <div className="flex flex-col gap-6">
                 <div className="flex items-center gap-x-4">{children}</div>
                 <div className="overflow-hidden">
-                    <video className="w-full h-60 object-cover rounded-xl" controls>
+                    {/* controlsList hides the Download item in Chrome/Edge's video menu;
+                        onContextMenu stops the right-click "Save video as…" */}
+                    <video
+                        className="w-full h-60 object-cover rounded-xl"
+                        controls
+                        controlsList="nodownload"
+                        onContextMenu={(e) => e.preventDefault()}
+                    >
                         <source
                             src={
                                 videoSrc ||

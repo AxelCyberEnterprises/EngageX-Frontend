@@ -37,9 +37,9 @@ const StartPracticeSetupSession = ({
     const { session_type: sessionType, slides } = getValues();
     const videoSrc =
         sessionType === "presentation"
-            ? "https://engagex-user-content-1234.s3.us-west-1.amazonaws.com/static-videos/intro-videos/Sarah+Presentation+Room+Intro+Video+.MP4"
+            ? "https://engagex-user-content-1234.s3.us-west-1.amazonaws.com/static-videos/intro-videos/Sarah+Presentation.mp4"
             : sessionType === "pitch"
-              ? "https://engagex-user-content-1234.s3.us-west-1.amazonaws.com/static-videos/intro-videos/New+Daniella+Pitch+Room+INtro.MP4"
+              ? "https://engagex-user-content-1234.s3.us-west-1.amazonaws.com/static-videos/intro-videos/Daniella+Pitch.mp4"
               : "";
 
     const { data, isPending: isGetSessionsPending } = useSessionHistory();
