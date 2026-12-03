@@ -22,6 +22,8 @@ const StartSession = ({ children, videoSrc }: IStartSessionProps) => {
                         controls
                         controlsList="nodownload"
                         onContextMenu={(e) => e.preventDefault()}
+                        // Remount when the link changes, so a video that loads late still switches over
+                        key={videoSrc}
                     >
                         <source
                             src={

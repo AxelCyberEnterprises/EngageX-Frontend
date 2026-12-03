@@ -2,6 +2,7 @@ import { FormType } from "@/components/forms/CoachingForm";
 import { Button } from "@/components/ui/button";
 import { useSessionHistory } from "@/hooks/auth";
 import { useCreateCoachingSession } from "@/hooks/sessions";
+import { useCoachingOverride } from "@/hooks/useCoachingOverride";
 import { useAppDispatch } from "@/store";
 import { closeDialog } from "@/store/slices/dynamicDialogSlice";
 import { HTMLAttributes, useCallback } from "react";
@@ -19,7 +20,10 @@ const StartCoachingSession = ({ initiationType, setValue, handleSubmit }: IStart
     const { data, isPending: isGetSessionsPending } = useSessionHistory();
     const dispatch = useAppDispatch();
 
+    // Some organizations get their own intro video (see src/config/enterprise-overrides.ts)
+    const { introVideo } = useCoachingOverride();
     const videoSrc =
+        introVideo ??
         "https://engagex-user-content-1234.s3.us-west-1.amazonaws.com/static-videos/intro-videos/Lisa+Coaching.mp4";
 
     const handleSessionSetupSubmit = useCallback(

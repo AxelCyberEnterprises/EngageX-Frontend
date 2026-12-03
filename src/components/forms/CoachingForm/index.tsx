@@ -5,6 +5,7 @@ import { Form } from "@/components/ui/form";
 import { coachingVEOptions } from "@/config/form-field-options";
 import { coachingQuickTips } from "@/config/quick-tips";
 import { useTheme } from "@/context/ThemeContext/hook";
+import { useCoachingOverride } from "@/hooks/useCoachingOverride";
 import { PRIMARY_COLOR } from "@/lib/constants";
 import { useImproveDefaults } from "@/lib/improve";
 import { cn } from "@/lib/utils";
@@ -29,6 +30,13 @@ const CoachingForm = () => {
     } = useTheme();
     const dispatch = useDispatch();
     const improve = useImproveDefaults("enterprise");
+
+    // Some organizations get their own room picture (see src/config/enterprise-overrides.ts)
+    const { roomImage } = useCoachingOverride();
+    const virtualEnvironmentOptions = useMemo(
+        () => (roomImage ? coachingVEOptions.map((option) => ({ ...option, src: roomImage })) : coachingVEOptions),
+        [roomImage],
+    );
 
     const form = useForm<FormType>({
         resolver: zodResolver(CoachingSchema),
@@ -59,7 +67,7 @@ const CoachingForm = () => {
                     <VirtualEnvironmentSection
                         {...{ form }}
                         className="[&_[data-slot='form-label']>div]:h-38 lg:[&_[data-slot='form-label']>div]:w-full md:[&_[data-slot='form-label']>div]:w-85 [&_[data-slot='form-label']>div]:w-full"
-                        options={coachingVEOptions}
+                        options={virtualEnvironmentOptions}
                     />
                     <QuickTips tips={coachingQuickTips} />
                 </section>
